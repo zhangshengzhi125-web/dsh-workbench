@@ -51,6 +51,10 @@ dsh plugin add <package-name>
 - 个人数据、会话记录、工作区内容；
 - 内部项目文档。
 
+## 同作者的插件
+
+- [dsh-dev-progress](https://github.com/zhangshengzhi125-web/dsh-dev-progress) —— 项目进度看板：清单导入、负责人、进度与备注，并发安全。
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
